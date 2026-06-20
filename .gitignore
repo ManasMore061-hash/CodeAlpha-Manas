@@ -1,0 +1,33 @@
+# Virtual environment
+.venv/
+venv/
+ENV/
+
+# Python cache
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# Temporary uploaded videos
+**/videos/temp_*
+**/videos/*.mp4
+**/videos/*.avi
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code / IDE configs
+.vscode/
+.idea/
+
+# Local model cache/downloads
+**/models/*.pt
+**/models/*.task
+
+# System generated artifacts
+.system_generated/
+browser/
+verified_response_*.png
+verified_response_*.webp
+*.log

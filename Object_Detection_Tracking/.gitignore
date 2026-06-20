@@ -1,0 +1,27 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyTorch and Ultralytics models
+*.pt
+models/yolov8n.pt
+
+# Project Outputs and Videos
+outputs/*
+!outputs/.gitkeep
+videos/*
+!videos/.gitkeep
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDEs
+.vscode/
+.idea/

@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1,
+    "tag": "greeting",
+    "category": "General",
+    "question": "Hello, hi, greetings, is anyone there, good morning?",
+    "answer": "Hello! Welcome to the premium AI Support Portal. I am your intelligent FAQ Assistant, powered by hybrid semantic search. How can I help you today?"
+  },
+  {
+    "id": 2,
+    "tag": "goodbye",
+    "category": "General",
+    "question": "Bye, goodbye, see you later, exit, quit, thank you",
+    "answer": "Goodbye! Thank you for using our support assistant. Please let us know if you have more questions in the future. Have a wonderful day!"
+  },
+  {
+    "id": 3,
+    "tag": "hybrid_search",
+    "category": "Technology",
+    "question": "How does the hybrid search and retrieval work?",
+    "answer": "The hybrid retrieval engine merges TF-IDF lexical matches with dense semantic embeddings calculated via SentenceTransformers (all-MiniLM-L6-v2). By combining these scores with weighted ranks, the system achieves highly accurate retrievals for both keyword-heavy queries and conceptual paraphrasing."
+  },
+  {
+    "id": 4,
+    "tag": "installation",
+    "category": "Setup",
+    "question": "How do I install and run the SaaS chatbot?",
+    "answer": "To install: 1. Clone the workspace. 2. Install dependencies via `pip install -r requirements_master.txt`. 3. Start the application by running `streamlit run app.py` from the `FAQ_Chatbot` folder."
+  },
+  {
+    "id": 5,
+    "tag": "confidence_levels",
+    "category": "Analytics",
+    "question": "What are the confidence score levels and how are they calculated?",
+    "answer": "Confidence levels represent the hybrid similarity score percentage: Excellent Match (90%+), Good Match (75-89%), Fair Match (60-74%), and Weak Match (below 60%). Queries falling below the threshold trigger fallback recommendations."
+  },
+  {
+    "id": 6,
+    "tag": "analytics_dashboard",
+    "category": "Features",
+    "question": "Where can I view usage stats and chatbot metrics?",
+    "answer": "You can select the 'Analytics Dashboard' tab in the main layout. It displays key KPIs (average confidence, response time, total queries) and interactive charts mapping daily conversation volumes and popular categories."
+  },
+  {
+    "id": 7,
+    "tag": "dataset_upload",
+    "category": "Admin",
+    "question": "Can I upload my own FAQ questions and dataset files?",
+    "answer": "Yes! Use the Admin Panel in the sidebar to upload a new FAQ dataset in either JSON or CSV formats. The system automatically validates structural fields and reloads the engine without requiring a restart."
+  },
+  {
+    "id": 8,
+    "tag": "favorite_bookmarks",
+    "category": "Features",
+    "question": "How do I bookmark or favorite FAQ answers?",
+    "answer": "Every retrieved answer contains a 'Bookmark' button. Clicking it flags that answer and displays it in the 'Saved Favorites' sidebar panel for easy, instant reference during your session."
+  },
+  {
+    "id": 9,
+    "tag": "theme_customization",
+    "category": "Features",
+    "question": "Does the dashboard support Dark Mode and Light Mode?",
+    "answer": "Absolutely! Toggle the 'Theme Mode' selector in the sidebar to switch between our custom glassmorphism Dark Mode and crisp Light Mode stylesheets instantly."
+  }
+]
